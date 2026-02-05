@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>MainCrafts</title>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    /* Header */
+    nav {
+      display: flex;
+      justify-content: space-between;
+      padding: 15px 40px;
+      background: #fff;
+    }
+
+    ul {
+      list-style: none;
+      display: flex;
+      gap: 20px;
+    }
+
+    li {
+      cursor: pointer;
+      position: relative;
+    }
+
+    /* Dropdown */
+    li ul {
+      display: none;
+      position: absolute;
+      background: #eee;
+      padding: 10px;
+      top: 25px;
+    }
+
+    li:hover ul {
+      display: block;
+    }
+
+    /* Hero */
+    .hero {
+      text-align: center;
+      padding: 80px;
+      color: white;
+      background: linear-gradient(135deg, #5f27cd, #341f97);
+    }
+
+    button {
+      padding: 10px 25px;
+      border: none;
+      border-radius: 20px;
+      cursor: pointer;
+    }
+
+    /* Features */
+    .features {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      padding: 40px;
+    }
+
+    .card {
+      padding: 20px;
+      background: #f4f4f4;
+      border-radius: 10px;
+      text-align: center;
+      width: 200px;
+    }
+
+    /* Footer */
+    footer {
+      background: #111;
+      color: white;
+      text-align: center;
+      padding: 15px;
+    }
+
+    @media (max-width: 768px) {
+      .features {
+        flex-direction: column;
+        align-items: center;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Header -->
+  <nav>
+    <h2>MainCrafts</h2>
+    <ul>
+      <li>Home</li>
+      <li>Features</li>
+      <li>Services
+        <ul>
+          <li>Web Design</li>
+          <li>Development</li>
+        </ul>
+      </li>
+      <li>Contact</li>
+    </ul>
+  </nav>
+
+  <!-- Hero -->
+  <div class="hero">
+    <h1>Build Smarter with MainCrafts 🚀</h1>
+    <p>Fast, responsive and scalable websites</p>
+    <button>Get Started</button>
+  </div>
+
+  <!-- Features -->
+  <div class="features">
+    <div class="card">
+      <i class="fa fa-bolt"></i>
+      <h3>Fast</h3>
+    </div>
+    <div class="card">
+      <i class="fa fa-mobile"></i>
+      <h3>Responsive</h3>
+    </div>
+    <div class="card">
+      <i class="fa fa-layer-group"></i>
+      <h3>Scalable</h3>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    © 2025 MainCrafts | Privacy | Terms | Contact
+  </footer>
+
+</body>
+</html>
